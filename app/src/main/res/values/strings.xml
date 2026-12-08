@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FM Assistant</string>
+    <string name="service_desc">FM Assistant আপনার ভয়েস কমান্ড অনুযায়ী স্ক্রিন পড়ে ও ক্লিক/টাইপ করে ফোনের কাজ করে দেয়।</string>
+</resources>
